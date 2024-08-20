@@ -1,0 +1,2 @@
+* Home is the default landing page. It should explain what the Wiki is for and have links to other wiki pages.
+* A visitor should be able to find all project docs from Home using the descriptions and links provided.
