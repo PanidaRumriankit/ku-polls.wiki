@@ -1,4 +1,4 @@
-# Poll Project Wiki
+# KU Polls Project Wiki
 This wiki is a hub for the documentation, guides, and resources that related to the Poll Project.
 
 
