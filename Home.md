@@ -1,2 +1,10 @@
-* Home is the default landing page. It should explain what the Wiki is for and have links to other wiki pages.
-* A visitor should be able to find all project docs from Home using the descriptions and links provided.
+# Poll Project Wiki
+This wiki is a hub for the documentation, guides, and resources that related to the Poll Project.
+
+
+* [[Vision and Scope]]
+Describe the purpose, goals, and “vision” of the project.
+* [[Requirements]]
+List the functional and non-functional requirements.
+* [[Project Plan]]
+Explain how the project will be performed, schedule of how/when the features will be implemented, and goals.
