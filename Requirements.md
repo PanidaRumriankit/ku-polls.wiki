@@ -1,1 +1,4 @@
-lists the functional and non-functional requirements.
+# KU Polls Requirements
+
+Author:  James Brucker    
+Revised: 17-8-2024
