@@ -11,4 +11,3 @@ The application displays a list of active poll questions and detail pages with t
 * The project runs successfully on the Django development server with no errors.
 * The app is correctly integrated into the Django project, and the initial view renders correctly.
 * The database works fine.
-* The admin interface is functional, allowing for CRUD operations on the app's models.
