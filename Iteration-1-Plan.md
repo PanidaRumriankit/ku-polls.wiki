@@ -6,7 +6,6 @@ The application displays a list of active poll questions and detail pages with t
 * Project Setup
 * Develop App
 * Create database
-* Develop Admin Interface
 # Acceptance Criteria
 * The project runs successfully on the Django development server with no errors.
 * The app is correctly integrated into the Django project, and the initial view renders correctly.
