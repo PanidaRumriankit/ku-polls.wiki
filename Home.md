@@ -11,3 +11,4 @@ Explain how the project will be performed, schedule of how/when the features wil
 
 Plan for each iteration:
 - [Iteration 1 Plan](../../wiki/Iteration-1-Plan)
+- [Iteration 2 Plan](../../wiki/Iteration-2-Plan)
