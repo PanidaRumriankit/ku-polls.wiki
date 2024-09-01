@@ -10,5 +10,5 @@ List the functional and non-functional requirements.
 Explain how the project will be performed, schedule of how/when the features will be implemented, and goals.
 
 Plan for each iteration:
-- [Iteration 1 Plan](../ku-polls/wiki/Iteration-1-Plan)
-- [Iteration 2 Plan](../ku-polls/wiki/Iteration-2-Plan)
+- [Iteration 1 Plan](../wiki/Iteration-1-Plan)
+- [Iteration 2 Plan](../wiki/Iteration-2-Plan)
