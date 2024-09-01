@@ -1,12 +1,11 @@
 # Goal
-The primary goal for this iteration is to build the foundational structure of a Django application by following the official Django tutorial. This includes setting up the project environment, creating the first Django app, and establishing the basic framework for future development.
+The primary goal for this iteration is to enhance the functionality and user experience of the polls application
 # Milestone
-The application displays a list of active poll questions and detail pages with the choices available for each question.
+* Enhancing code
+* Implemented a redirect
+* Write unit tests
 # Features
-* Project Setup
-* Develop App
-* Create database
-# Acceptance Criteria
-* The project runs successfully on the Django development server with no errors.
-* The app is correctly integrated into the Django project, and the initial view renders correctly.
-* The database works fine.
+* Added the ability to specify and control when voting is allowed for each poll.
+* Redirected users from the base URL to the polls index, enhancing navigation.
+* Provided user feedback through error messages if they attempt to access a page where voting is not allowed.
+* Refactored views to use model methods for better encapsulation
