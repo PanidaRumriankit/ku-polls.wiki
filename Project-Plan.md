@@ -69,11 +69,12 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Separate sensitive configuration data from source code.|
 |           | Each poll may have an end date that is the final date for submitting a choice. |
 |           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
-|           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
+|           | Redirect to an index page when users try to navigate a nonexistent or has not been published page. |
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
-|     4     | Create data fixtures to initialize users and polls data.|
+|     4     | Unit tests and code coverage are run automatically when new code is pushed to Github. |
+|           | Create data fixtures to initialize users and polls data.|
 |           | Ensure application is runnable on different operating systems. |
 |           | Create and test installation instructions. |
 |           | Review, document, and cleanup all code. |
