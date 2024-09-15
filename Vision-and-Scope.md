@@ -88,8 +88,7 @@ Two such products are:
 4. No responses or change to a response are allowed after a poll's end date.
 5. Poll questions are not visible before a poll's starting date.
 6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
-8. The application will be portable with a simple installation procedure.
+7. The application will be portable with a simple installation procedure.
 
 
 ## Optional Features For Staged Release
@@ -107,8 +106,3 @@ These features will not be in the initial release, but may be added to future re
 2. User interface for adding "users" with username and password. The framework provides two mechanisms for this:
    - admin interface to add users and passwords
    - a data import function that can import user data from a JSON or CSV file
-
-
-## References
-
-1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
