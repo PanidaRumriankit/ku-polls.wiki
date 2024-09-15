@@ -2,7 +2,6 @@
 
 # Main Features
 1. Multiple choices for the surveys.
-2. Available for users within the organization only to submit the response.
 3. No responses or changes to a response are allowed after a poll's end date.
 4. Open and close poll for the poll organizer.
 5. Anyone should view the result of the poll after the form is started.
